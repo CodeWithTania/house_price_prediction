@@ -1,9 +1,6 @@
 Markdown
 # 🏠 House Price Prediction (Regression Analysis)
 
-### 📌 ABOUT / DESCRIPTION (Copy this for GitHub 'About' Section):
-"An Intelligent House Price Prediction system using Python and Machine Learning. Implements regression models to analyze property features and predict market prices with data-driven insights."
-
 ---
 
 # 📖 README.md CONTENT STARTS HERE:
